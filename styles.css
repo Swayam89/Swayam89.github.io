@@ -327,9 +327,9 @@ body.menu-open .nav__burger i:last-child { transform: translateY(-4px) rotate(-4
 .work__grid[data-view="list"] .work__item[data-index="3"] { width: 29%; align-items: center; }
 .work__grid[data-view="list"] .work__item[data-index="4"], .work__grid[data-view="list"] .work__item[data-index="5"] { width: 50%; }
 .work__grid[data-view="list"] .work__item[data-index="7"], .work__grid[data-view="list"] .work__item[data-index="8"] { width: 50%; }
-.work__grid[data-view="list"] .work__item[data-index="9"], .work__grid[data-view="list"] .work__item[data-index="12"], .work__grid[data-view="list"] .work__item[data-index="13"] { width: 100%; }
-.work__grid[data-view="list"] .work__item[data-index="10"] { width: 71%; }
-.work__grid[data-view="list"] .work__item[data-index="11"] { width: 29%; align-items: center; }
+.work__grid[data-view="list"] .work__item[data-index="9"] { width: 71%; }
+.work__grid[data-view="list"] .work__item[data-index="10"] { width: 29%; align-items: center; }
+.work__grid[data-view="list"] .work__item[data-index="11"] { width: 100%; }
 .work__grid[data-view="list"] .work__title { font-family: var(--font-sans); font-size: 48px; font-weight: 500; letter-spacing: -.02em; line-height: 1; }
 .work__grid[data-view="list"] .work__line { background: var(--ink); }
 
